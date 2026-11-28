@@ -4,8 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/kushgr-2604/pratice-repo.git'
+                checkout scm
             }
         }
 
